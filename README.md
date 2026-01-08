@@ -16,7 +16,7 @@ A powerful **Python-based ICMP Ping Sweeper** built using **Scapy**, designed to
 - 📡 ICMP Echo Request (Ping) discovery  
 - ⚡ Fast and lightweight scanning  
 - 🎨 ASCII banner with `pyfiglet`  
-- 🌈 Colored terminal output using `termcolor`  
+- 🎨 Colored terminal output using `termcolor`  
 - 🔇 Suppresses Scapy MAC address warnings  
 - 🛡️ Robust error handling using `try / except`
 
